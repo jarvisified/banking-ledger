@@ -1,4 +1,4 @@
-# Mini Ledger
+# Banking Ledger
 
 A small banking ledger in plain Java 17, no frameworks: accounts hold money, transfers move it safely
 between them, and every account keeps a transaction history. Many threads can transfer at once without
